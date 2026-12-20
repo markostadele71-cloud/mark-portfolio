@@ -1,0 +1,733 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Markos Tadele Mamo — Information Systems Student &amp; Web Developer
+    </title>
+
+    <!-- SEO Metadata -->
+    <meta
+      name="description"
+      content="Personal developer portfolio of Markos Tadele Mamo, an Information Systems student at Hawassa University and Web Developer from Hawassa, Ethiopia."
+    />
+    <meta
+      name="keywords"
+      content="Markos Tadele Mamo, Web Developer, Information Systems, Hawassa University, Ethiopia, Portfolio, Java, C++, JavaScript, MySQL"
+    />
+    <meta name="author" content="Markos Tadele Mamo" />
+    <meta name="theme-color" content="#0b0f17" />
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Markos Tadele Mamo — Information Systems Student &amp; Web Developer"
+    />
+    <meta
+      property="og:description"
+      content="Explore the projects, technical skills, education, and background of Markos Tadele Mamo, an Information Systems student based in Hawassa, Ethiopia."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Markos Tadele Mamo — Developer Portfolio"
+    />
+    <meta
+      name="twitter:description"
+      content="Information Systems student at Hawassa University | Web Developer."
+    />
+
+    <!-- Inline SVG Favicon -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0f17'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='700' font-size='26' fill='%232dd4bf'%3EMT%3C/text%3E%3C/svg%3E"
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Header & Navigation -->
+    <header class="site-header" id="site-header">
+      <div class="container nav-container">
+        <a href="#home" class="brand" aria-label="Markos Tadele Mamo Home">
+          <span class="brand-mark" aria-hidden="true">MT</span>
+          <span class="brand-text"
+            >Markos<span class="accent-dot">.</span></span
+          >
+        </a>
+
+        <nav class="desktop-nav" aria-label="Primary Navigation">
+          <ul class="nav-list">
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#education" class="nav-link">Education</a></li>
+            <li id="nav-experience-item">
+              <a href="#experience" class="nav-link">Experience</a>
+            </li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <button
+            type="button"
+            id="theme-toggle"
+            class="icon-btn"
+            aria-label="Toggle dark and light mode"
+            aria-pressed="false"
+            title="Toggle theme"
+          >
+            <svg
+              class="icon-sun"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="4"></circle>
+              <path
+                d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"
+              ></path>
+            </svg>
+            <svg
+              class="icon-moon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            id="mobile-menu-toggle"
+            class="icon-btn mobile-only"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            <svg
+              class="icon-menu"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+            <svg
+              class="icon-close"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <nav
+        id="mobile-drawer"
+        class="mobile-drawer"
+        aria-label="Mobile Navigation"
+        hidden
+      >
+        <ul class="mobile-nav-list">
+          <li><a href="#about" class="mobile-nav-link">About</a></li>
+          <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+          <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+          <li><a href="#education" class="mobile-nav-link">Education</a></li>
+          <li id="mobile-nav-experience-item">
+            <a href="#experience" class="mobile-nav-link">Experience</a>
+          </li>
+          <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- Home / Hero Section -->
+      <section id="home" class="hero-section">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="container hero-grid">
+          <div class="hero-content reveal">
+            <div class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span
+                >Hawassa, Ethiopia &bull; Open to Internships &amp;
+                Collaborations</span
+              >
+            </div>
+
+            <h1 class="hero-title">
+              Hi, I&rsquo;m
+              <span class="gradient-text">Markos Tadele Mamo</span>
+            </h1>
+
+            <p class="hero-subtitle">
+              Information Systems Student
+              <span class="divider-pipe" aria-hidden="true">|</span> Web
+              Developer
+            </p>
+
+            <p class="hero-description">
+              Motivated Information Systems student at Hawassa University with a
+              strong interest in web development, UI/UX design, and database
+              management. Passionate about building practical digital solutions
+              and continuously learning through hands-on practice.
+            </p>
+
+            <div class="hero-cta-group">
+              <a href="#projects" class="btn btn-primary">
+                <span>View My Projects</span>
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+              <a
+                href="assets/Markos_Tadele_CV (2).pdf"
+                download="Markos_Tadele_CV (2).pdf"
+                class="btn btn-secondary"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span>Download CV</span>
+              </a>
+            </div>
+
+            <div class="hero-socials" aria-label="Social Media Links">
+              <a
+                href="https://github.com/markostadele71-cloud"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link"
+                aria-label="GitHub Profile"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.4-5.26 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"
+                  />
+                </svg>
+                <span>GitHub</span>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/markos-tadele-858a5b449?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link"
+                aria-label="LinkedIn Profile"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M4.98 3.5a2.48 2.48 0 1 0 0 4.96 2.48 2.48 0 0 0 0-4.96ZM3 9h4v12H3V9Zm7 0h3.8v1.64h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.58c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95V21h-4V9Z"
+                  />
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+              <a
+                href="mailto:markostadele71@gmail.com"
+                class="social-link"
+                aria-label="Email Markos Tadele Mamo"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal">
+            <div class="profile-frame">
+              <img
+                src="assets/images/profile.jpg"
+                alt="Markos Tadele Mamo profile photo"
+                class="profile-image"
+                width="360"
+                height="360"
+              />
+              <div class="floating-badge">
+                <span class="mono-tag">&lt;developer /&gt;</span>
+                <span class="badge-sub">Hawassa University</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Me Section -->
+      <section id="about" class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-eyebrow">About Me</span>
+            <h2 class="section-title">
+              Driven by curiosity, grounded in Information Systems
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-narrative reveal">
+              <p>
+                I am <strong>Markos Tadele Mamo</strong>, currently pursuing a
+                Bachelor of Science in
+                <strong>Information Systems at Hawassa University</strong> in
+                Hawassa, Ethiopia (Expected Graduation: 2027/28). My studies
+                combine Web development, database management, and information
+                technology.
+              </p>
+              <p>
+                I enjoy turning real-world problems into practical digital
+                solutions—whether that means building clean, responsive web
+                interfaces with HTML5, CSS3, and JavaScript, writing structured
+                logic in Java or C++, or working with relational databases in
+                MySQL.
+              </p>
+              <p>
+                My goal is to keep growing through academic studies, hands-on
+                practice, and personal projects while contributing to
+                collaborative teams and real-world software.
+              </p>
+            </div>
+
+            <div class="about-highlights reveal">
+              <article class="info-card">
+                <span class="info-label">University</span>
+                <strong class="info-value">Hawassa University</strong>
+                <span class="info-meta">B.Sc. Information Systems</span>
+              </article>
+              <article class="info-card">
+                <span class="info-label">Location</span>
+                <strong class="info-value">Hawassa, Ethiopia</strong>
+              </article>
+              <article class="info-card">
+                <span class="info-label">Primary Focus</span>
+                <strong class="info-value">Web &amp; Software Dev</strong>
+                <span class="info-meta">fullstack (frontend and backend)</span>
+              </article>
+              <article class="info-card">
+                <span class="info-label">Mindset</span>
+                <strong class="info-value">Continuous Learner</strong>
+                <span class="info-meta">Problem Solving &amp; Growth</span>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Technical Skills Section -->
+      <section id="skills" class="section section-alt">
+        <div class="container">
+          <div class="section-header section-header-row reveal">
+            <div>
+              <span class="section-eyebrow">Technical Skills</span>
+              <h2 class="section-title">
+                Tools &amp; technologies I work with
+              </h2>
+            </div>
+            <div id="skills-owner-toolbar" class="skills-toolbar" hidden>
+              <button
+                type="button"
+                id="toggle-skill-editor"
+                class="btn btn-outline btn-sm"
+              >
+                <span>Edit Skills</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="skill-editor-panel" class="skill-editor-panel" hidden>
+            <div class="skill-editor-header">
+              <h3>Manage Skills (Owner Mode)</h3>
+              <div class="skill-editor-actions">
+                <button
+                  type="button"
+                  id="export-skills-btn"
+                  class="btn btn-outline btn-sm"
+                >
+                  Copy JSON
+                </button>
+                <button
+                  type="button"
+                  id="reset-skills-btn"
+                  class="btn btn-outline btn-sm"
+                >
+                  Reset Default
+                </button>
+              </div>
+            </div>
+            <form id="add-skill-form" class="add-skill-form">
+              <label class="sr-only" for="skill-category-select"
+                >Category</label
+              >
+              <select id="skill-category-select" required>
+                <option value="Programming Languages">
+                  Programming Languages
+                </option>
+                <option value="Web Development">Web Development</option>
+                <option value="Database">Database</option>
+                <option value="Tools">Tools</option>
+              </select>
+              <label class="sr-only" for="skill-name-input">Skill Name</label>
+              <input
+                type="text"
+                id="skill-name-input"
+                placeholder="Skill name"
+                required
+                maxlength="40"
+              />
+              <label class="sr-only" for="skill-level-input"
+                >Proficiency Percentage</label
+              >
+              <input
+                type="number"
+                id="skill-level-input"
+                placeholder="Level %"
+                min="10"
+                max="100"
+                value="75"
+                required
+              />
+              <button type="submit" class="btn btn-primary btn-sm">
+                Add Skill
+              </button>
+            </form>
+          </div>
+
+          <div id="skills-grid" class="skills-grid">
+            <!-- Populated from js/data.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="section-header section-header-row reveal">
+            <div>
+              <span class="section-eyebrow">Projects</span>
+              <h2 class="section-title">Projects</h2>
+            </div>
+            <div id="projects-owner-toolbar" class="skills-toolbar" hidden>
+              <button
+                type="button"
+                id="toggle-project-editor"
+                class="btn btn-outline btn-sm"
+              >
+                <span>Edit Projects</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="project-editor-panel" class="skill-editor-panel" hidden>
+            <div class="skill-editor-header">
+              <h3>Manage Projects (Owner Mode)</h3>
+              <div class="skill-editor-actions">
+                <button
+                  type="button"
+                  id="export-projects-btn"
+                  class="btn btn-outline btn-sm"
+                >
+                  Copy JSON
+                </button>
+                <button
+                  type="button"
+                  id="reset-projects-btn"
+                  class="btn btn-outline btn-sm"
+                >
+                  Reset Default
+                </button>
+              </div>
+            </div>
+            <form id="add-project-form" class="add-project-form">
+              <input
+                type="text"
+                id="project-title-input"
+                placeholder="Project name"
+                required
+                maxlength="60"
+              />
+              <input
+                type="text"
+                id="project-tech-input"
+                placeholder="Technologies (e.g., Java, OOP)"
+                required
+                maxlength="80"
+              />
+              <input
+                type="text"
+                id="project-desc-input"
+                placeholder="Short description (optional)"
+                maxlength="160"
+              />
+              <input
+                type="url"
+                id="project-github-input"
+                placeholder="GitHub URL (optional)"
+              />
+              <input
+                type="url"
+                id="project-live-input"
+                placeholder="Live Demo URL (optional)"
+              />
+              <button type="submit" class="btn btn-primary btn-sm">
+                Add Project
+              </button>
+            </form>
+          </div>
+
+          <div id="projects-grid" class="projects-grid">
+            <!-- Populated from js/data.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Education Section -->
+      <section id="education" class="section section-alt">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-eyebrow">Education</span>
+            <h2 class="section-title">Academic Background</h2>
+          </div>
+
+          <div id="education-container" class="education-layout">
+            <!-- Populated from js/data.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience Section -->
+      <section id="experience" class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-eyebrow">Experience</span>
+            <h2 class="section-title">Experience &amp; Activities</h2>
+          </div>
+
+          <div id="experience-timeline" class="timeline">
+            <!-- Populated from js/data.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="section section-alt">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-eyebrow">Contact</span>
+            <h2 class="section-title">
+              Let&rsquo;s connect &amp; build something together
+            </h2>
+            <p class="section-subtitle">
+              Whether you&rsquo;re a recruiter, internship coordinator, or
+              developer looking to collaborate—feel free to reach out.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-info reveal">
+              <div class="contact-card">
+                <h3>Direct Channels</h3>
+                <p class="contact-card-desc">
+                  Reach out directly via email or connect with me on GitHub and
+                  LinkedIn.
+                </p>
+
+                <ul class="contact-links-list" id="contact-links-list">
+                  <!-- Populated from js/data.js -->
+                </ul>
+
+                <div class="resume-callout">
+                  <div>
+                    <strong>Looking for my CV?</strong>
+                    <p>Download a copy of my resume in PDF format.</p>
+                  </div>
+                  <a
+                    href="assets/Markos_Tadele_CV (2).pdf"
+                    download="Markos_Tadele_CV (2).pdf"
+                    class="btn btn-secondary btn-sm"
+                  >
+                    Download CV (PDF)
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-form-wrapper reveal">
+              <form id="contact-form" class="contact-form" novalidate>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="contact-name">Your Name</label>
+                    <input
+                      type="text"
+                      id="contact-name"
+                      name="name"
+                      placeholder="Your name"
+                      required
+                    />
+                  </div>
+                  <div class="form-group">
+                    <label for="contact-email">Email Address</label>
+                    <input
+                      type="email"
+                      id="contact-email"
+                      name="email"
+                      placeholder="you@example.com"
+                      required
+                    />
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-subject">Subject</label>
+                  <input
+                    type="text"
+                    id="contact-subject"
+                    name="subject"
+                    placeholder="Internship / Collaboration"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-message">Message</label>
+                  <textarea
+                    id="contact-message"
+                    name="message"
+                    rows="5"
+                    placeholder="Write your message here..."
+                    required
+                  ></textarea>
+                </div>
+
+                <div class="form-footer">
+                  <button type="submit" class="btn btn-primary">
+                    <span>Send Message</span>
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <line x1="22" y1="2" x2="11" y2="13"></line>
+                      <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                  </button>
+                  <p
+                    id="form-status"
+                    class="form-status"
+                    role="status"
+                    aria-live="polite"
+                  ></p>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-copy">
+          &copy; <span id="current-year">2026</span>
+          <strong>Markos Tadele Mamo</strong>. Hawassa, Ethiopia.
+        </p>
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <button
+      type="button"
+      id="back-to-top"
+      class="back-to-top"
+      aria-label="Back to top"
+      title="Back to top"
+    >
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <polyline points="18 15 12 9 6 15"></polyline>
+      </svg>
+    </button>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
